@@ -68,3 +68,6 @@ Songs with no search results are skipped with a warning. The token is saved to `
 ```bash
 uv run pytest
 ```
+
+## To-Do
+If the playlist already exists, list the tracks in it. Before adding check if the track already exists in playlist.
