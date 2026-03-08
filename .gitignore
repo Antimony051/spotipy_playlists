@@ -1,0 +1,20 @@
+# credentials and tokens
+.env
+.spotify_token.json
+
+# dependencies and build
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+
+# dev/research files
+fixed-spotify-open-api.yml
+get_playlists.txt
+instructions.txt
+songs.txt
+
+# tooling
+.claude/
